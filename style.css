@@ -1,0 +1,13 @@
+.btn{
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: 2s;
+    cursor: pointer;
+}
+.primary { background:blue;color:white; }
+.outline { border:2px solid blue;background:none; }
+.ghost { background:none;color:blue; }
+
+.btn:hover {
+ transform:translateY(-3px);
+}
